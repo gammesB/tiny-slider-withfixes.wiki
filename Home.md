@@ -1,5 +1,4 @@
-Welcome to the tiny-slider wiki!<br/><br/><br/>
-
+Welcome to the tiny-slider wiki!<br/><br/>
 
 Here the questions and answers can be found so that "Issues" won't become the information hub<br/><br/>
 
@@ -7,8 +6,8 @@ Here the questions and answers can be found so that "Issues" won't become the in
 [Lazy loading for picture tag](#lazyloadingpicture)<br/>
 
 
-<a name="lazyloadingpicture"/><br/>
 ## Lazy loading for picture tag<br/>
+<a name="lazyloadingpicture"/>
 Picture is one of the options next to img which has lazyloading support.<br/>
 A example is:<br/>
 ```html
